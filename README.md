@@ -5,7 +5,7 @@
 
 
 ### 💫 About Me
-- 🔭 I’m currently working on **AI/ML Projects**
+- 🔭 I’m working on **AI/ML Projects**
 - 🌱 I’m currently learning **Fullstack Development** and **Generative AI**
 - ✨ I’m a passionate **UI/UX Designer**
 - 🤝🏽 I’m looking for help with **Coding in DSA**
