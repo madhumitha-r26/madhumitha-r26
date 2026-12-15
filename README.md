@@ -88,9 +88,9 @@ I combine **machine learning**, **full-stack development** and **UI/UX design** 
 
 | Organization | Designation | Role Description | Duration |
 |---|---|---|---|
-| Tamil Nadu e-Governance Agency - Chennai, Tamil Nadu  | Junior Machine Learning Engineer - NLP | ML engineer built full-stack AI/ML solutions for government-scale systems. | Apr 2025 - June 2026 |
-| Zidio Development - Bengaluru, Karnataka | Fullstack Developer Intern | Built a full-stack task management app end-to-end using the MERN stack. | Jan 2025 - Apr 2025 |
-| Slash Mark IT Solutions (OPC) Pvt. Ltd - Virtual   | Web Development Intern | Developed responsive, cross-platform interfaces leveraging HTML, CSS, Bootstrap, and JavaScript, prioritizing visual hierarchy, intuitive navigation, and engagement across all screen sizes. | May 2024 – Aug 2024 |
+| Tamil Nadu e-Governance Agency - Chennai, Tamil Nadu  | Junior Machine Learning Engineer - NLP | Junior Engineer (AI/ML) with experience in full-stack development, data preprocessing, dataset annotation, and machine learning model training, contributing to the development of AI-driven solutions for the Government of Tamil Nadu. | Apr 2025 - June 2026 |
+| Zidio Development - Bengaluru, Karnataka | Fullstack Developer Intern | Built a MERN task management app with secure auth, responsive React/Tailwind/MUI UI, RESTful CRUD APIs, and a dynamic dashboard. Gained hands-on experience in API integration, database design, debugging, optimization, and full-stack architecture. | Jan 2025 - Apr 2025 |
+| Slash Mark IT Solutions (OPC) Pvt. Ltd - Virtual   | Web Development Intern | Developed frontend applications with responsive, cross-platform interfaces leveraging HTML, CSS, Bootstrap, and JavaScript by applying core web design principles, prioritizing visual hierarchy, intuitive navigation, and engagement across all screen sizes. | May 2024 – Aug 2024 |
 
 
 ➡️ **More projects:** [madhumitha26portfolio.netlify.app/projects](https://madhumitha26portfolio.netlify.app/projects)
