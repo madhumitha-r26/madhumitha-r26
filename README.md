@@ -7,7 +7,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0E75B6&center=true&vCenter=true&width=640&lines=I+build+intelligent+products+people+love+to+use;AI%2FML+%2B+Full+Stack+%2B+UI%2FUX+in+one+toolkit;Python+%E2%80%A2+Flask+%E2%80%A2+MERN+Stack+%E2%80%A2+PyTorch%22)](https://madhumitha26portfolio.netlify.app/projects)
 
 <p>
-  <a href="https://madhumitha26portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-View%20Website-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://madhumitha26portfolio.netlify.app/projects"><img src="https://img.shields.io/badge/Portfolio-View%20Projects-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://madhumitha26portfolio.netlify.app/docs/MADHUMITHA_R.pdf"><img src="https://img.shields.io/badge/Resume-Download%20PDF-7f5af0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
   <a href="https://linkedin.com/in/madhumitha263-ravichandran"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:madhumitharavichandran26@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
