@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0E75B6&center=true&vCenter=true&width=640&lines=I+build+intelligent+products+people+love+to+use;AI%2FML+%2B+Full+Stack+%2B+UI%2FUX+in+one+toolkit;Python+%E2%80%A2+Flask+%E2%80%A2+MERN+Stack+%E2%80%A2+PyTorch%22)](https://madhumitha26portfolio.netlify.app/projects)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0E75B6&center=true&vCenter=true&width=640&lines=I+build+intelligent+products+people+love+to+use;AI%2FML+%2B+Full+Stack+%2B+UI%2FUX+in+one+toolkit;Python+%E2%80%A2+Flask+%E2%80%A2+MERN+Stack+%E2%80%A2+PyTorch)](https://madhumitha26portfolio.netlify.app/projects)
 
 <p>
   <a href="https://madhumitha26portfolio.netlify.app/projects"><img src="https://img.shields.io/badge/Portfolio-View%20Projects-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
