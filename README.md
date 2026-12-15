@@ -17,10 +17,10 @@
 
 </div>
 
----
 
 I combine **machine learning**, **full-stack development** and **UI/UX design** to build products that are smart under the hood and delightful on the surface. Most of my work is in **Python**, and I like taking an idea from a Figma wireframe all the way to a deployed app.
 
+<center>
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -41,9 +41,10 @@ I combine **machine learning**, **full-stack development** and **UI/UX design** 
 </tr>
 </table>
 
+</center>
+
 > 💬 **Ask me about:** Python, ML pipelines, computer vision (OpenCV), UI/UX design, building and deploying web apps.
 
----
 
 ## <img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/f14beaa3-619a-4d45-93dc-1b1ac50dafa8" /> Tech Stack
 
@@ -94,7 +95,6 @@ I combine **machine learning**, **full-stack development** and **UI/UX design** 
 
 ➡️ **More projects:** [madhumitha26portfolio.netlify.app/projects](https://madhumitha26portfolio.netlify.app/projects)
 
----
 
 ## <img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/95318c14-f92d-4a75-9b5e-c15cf756dca5" /> GitHub Stats
 
@@ -128,7 +128,6 @@ I combine **machine learning**, **full-stack development** and **UI/UX design** 
   <a href="https://instagram.com/my_crazy_artzone_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
----
 
 ## <img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/b683bc48-6616-4caa-b5c6-41900e5cf7ed" /> Let's Work Together
 
