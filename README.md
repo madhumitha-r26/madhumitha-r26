@@ -93,9 +93,6 @@ I combine **machine learning**, **full-stack development** and **UI/UX design** 
 | Slash Mark IT Solutions (OPC) Pvt. Ltd - Virtual   | Web Development Intern | Developed frontend applications with responsive, cross-platform interfaces leveraging HTML, CSS, Bootstrap, and JavaScript by applying core web design principles, prioritizing visual hierarchy, intuitive navigation, and engagement across all screen sizes. | May 2024 – Aug 2024 |
 
 
-➡️ **More projects:** [madhumitha26portfolio.netlify.app/projects](https://madhumitha26portfolio.netlify.app/projects)
-
-
 ## <img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/95318c14-f92d-4a75-9b5e-c15cf756dca5" /> GitHub Stats
 
 <div align="center">
