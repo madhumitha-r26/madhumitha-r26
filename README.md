@@ -43,7 +43,6 @@ I combine **machine learning**, **full-stack development** and **UI/UX design** 
 
 </center>
 
-> 💬 **Ask me about:** Python, ML pipelines, computer vision (OpenCV), UI/UX design, building and deploying web apps.
 
 
 ## <img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/f14beaa3-619a-4d45-93dc-1b1ac50dafa8" /> Tech Stack
