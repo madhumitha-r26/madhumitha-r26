@@ -56,7 +56,7 @@ I combine **machine learning**, **full-stack development** and **UI/UX design** 
 **AI / ML & Data**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,numpy,pandas&theme=dark" alt="AI ML and data" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,numpy,pandas&theme=dark" alt="AI ML and data" />
 </p>
 
 **Frontend**
